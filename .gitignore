@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment files — NEVER commit secrets
+.env
+.env.*
+!.env.example
+
+# SQLite local databases
+*.db
+*.db-backup
+*.db.backup
+
+# Logs
+*.log
+frontend.log
+
+# Node.js
+node_modules/
+.next/
+.nuxt/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.tsbuildinfo
+next-env.d.ts
+python_version.txt
+runtime.txt
+
+# Local utilities
+*.bat
+*.err

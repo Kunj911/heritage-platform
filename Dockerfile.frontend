@@ -1,0 +1,22 @@
+# Dockerfile.frontend
+FROM node:18-alpine
+
+WORKDIR /app
+
+RUN apk add --no-cache libc6-compat
+
+COPY apps/frontend/package.json ./
+RUN npm install
+
+COPY apps/frontend/ .
+
+# Disable telemetry during build
+ENV NEXT_TELEMETRY_DISABLED 1
+
+RUN npm run build
+
+EXPOSE 3000
+
+ENV PORT 3000
+
+CMD ["npm", "run", "start"]
